@@ -2351,7 +2351,7 @@
         "haircolor":  "Silver",
         "animegenre":  "Slice of Life / Comedy",
         "human":  false,
-        "eyecolor": "Yellow"
+        "eyecolor": "Red"
     },
     {
         "name":  "Yakuko Etsushimaru",
