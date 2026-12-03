@@ -1196,7 +1196,7 @@
         "eyecolor": "Brown"
     },
     {
-        "name":  "Nanase",
+        "name":  "Yuzuki Nanase",
         "anime":  "Chitose in the Ramune Bottle",
         "age":  16,
         "gender":  "Female",
@@ -2392,7 +2392,7 @@
     {
         "name":  "Seeper",
         "anime":  "Pokemon",
-        "age":  1,
+        "age":  0,
         "gender":  "Other",
         "height":  40,
         "image":  "assets/images/seeper.png",
@@ -2581,5 +2581,95 @@
         "haircolor":  "Black",
         "animegenre":  "Action / Harem / Ecchi / Supernatural",
         "eyecolor": "Green"
+    },
+    {
+        "name":  "Ai Hayasaka",
+        "anime":  "Kaguya-sama: Love is War",
+        "age":  18,
+        "gender":  "Female",
+        "height":  162,
+        "image":  "assets/images/aihayasaka.png",
+        "haircolor":  "Blonde",
+        "animegenre":  "Romance / Comedy / School",
+        "eyecolor": "Blue"
+    },
+    {
+        "name":  "Asuka Nishino",
+        "anime":  "Chitose in the Ramune Bottle",
+        "age":  17,
+        "gender":  "Female",
+        "height":  160,
+        "image":  "assets/images/asukanishino.png",
+        "haircolor":  "Silver",
+        "animegenre":  "Romance / Drama / School",
+        "eyecolor": "Purple"
+    },
+    {
+        "name":  "Yua Uchida",
+        "anime":  "Chitose in the Ramune Bottle",
+        "age":  16,
+        "gender":  "Female",
+        "height":  155,
+        "image":  "assets/images/yuauchida.png",
+        "haircolor":  "Brown",
+        "animegenre":  "Romance / Drama / School",
+        "eyecolor": "Black"
+    },
+    {
+        "name":  "Shinobu Kocho",
+        "anime":  "Demon Slayer",
+        "age":  18,
+        "gender":  "Female",
+        "height":  151,
+        "image":  "assets/images/shinobukocho.jpg",
+        "haircolor":  "Black / Purple",
+        "animegenre":  "Action / Fantasy / Supernatural",
+        "eyecolor": "Purple"
+    },
+    {
+        "name":  "Akane Kurokawa",
+        "anime":  "Oshi no Ko",
+        "age":  17,
+        "gender":  "Female",
+        "height":  163,
+        "image":  "assets/images/akanekurokawa.png",
+        "haircolor":  "Blue",
+        "animegenre":  "Drama / Mystery",
+        "eyecolor": "Blue"
+    },
+    {
+        "name":  "Mem-Cho",
+        "anime":  "Oshi no Ko",
+        "age":  25,
+        "gender":  "Female",
+        "height":  155,
+        "image":  "assets/images/memcho.png",
+        "haircolor":  "Blonde",
+        "animegenre":  "Drama / Mystery",
+        "eyecolor": "Blue"
+    },
+    {
+        "name":  "Aquana",
+        "anime":  "Pokemon",
+        "age":  0,
+        "gender":  "Other",
+        "height":  100,
+        "image":  "assets/images/aquana.png",
+        "haircolor":  "Blue",
+        "animegenre":  "Adventure / Fantasy / Comedy",
+        "human":  false,
+        "eyecolor": "Black"
+    },
+    {
+        "name":  "Ultrigaria",
+        "anime":  "Pokemon",
+        "age":  0,
+        "gender":  "Other",
+        "height":  100,
+        "image":  "assets/images/ultrigaria.png",
+        "haircolor":  "Yellow / Green",
+        "animegenre":  "Adventure / Fantasy / Comedy",
+        "human":  false,
+        "eyecolor": "Black"
     }
 ];
