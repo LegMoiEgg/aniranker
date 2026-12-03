@@ -2493,5 +2493,93 @@
         "haircolor":  "Blonde",
         "animegenre":  "Romance / Comedy / School",
         "eyecolor": "Blue"
+    },
+    {
+        "name":  "Remielle Dan",
+        "anime":  "Zenless Zone Zero",
+        "age":  100,
+        "gender":  "Female",
+        "height":  167,
+        "image":  "assets/images/remielledan.jpg",
+        "haircolor":  "Pink",
+        "animegenre":  "Action / Sci-Fi",
+        "eyecolor": "Pink"
+    },
+    {
+        "name":  "Claret Flint",
+        "anime":  "Zenless Zone Zero",
+        "age":  18,
+        "gender":  "Female",
+        "height":  166,
+        "image":  "assets/images/claretflint.png",
+        "haircolor":  "Red",
+        "animegenre":  "Action / Sci-Fi",
+        "eyecolor": "Blonde"
+    },
+    {
+        "name":  "Velina Airgid",
+        "anime":  "Zenless Zone Zero",
+        "age":  28,
+        "gender":  "Female",
+        "height":  172,
+        "image":  "assets/images/velinaairgid.jpg",
+        "haircolor":  "Purple",
+        "animegenre":  "Action / Sci-Fi",
+        "eyecolor": "Silver"
+    },
+    {
+        "name":  "Cissia",
+        "anime":  "Zenless Zone Zero",
+        "age":  24,
+        "gender":  "Female",
+        "height":  156,
+        "image":  "assets/images/cissia.png",
+        "haircolor":  "Red",
+        "animegenre":  "Action / Sci-Fi",
+        "eyecolor": "Blonde"
+    },
+    {
+        "name":  "Tsunade",
+        "anime":  "Naruto",
+        "age":  54,
+        "gender":  "Female",
+        "height":  163,
+        "image":  "assets/images/tsunade.jpg",
+        "haircolor":  "Blonde",
+        "animegenre":  "Action / Adventure / Fantasy",
+        "eyecolor": "Brown"
+    },
+    {
+        "name":  "Yuki Nonaka",
+        "anime":  "The Testament of Sister New Devil",
+        "age":  16,
+        "gender":  "Female",
+        "height":  163,
+        "image":  "assets/images/yukkinonaka.jpg",
+        "haircolor":  "Blue",
+        "animegenre":  "Action / Harem / Ecchi / Supernatural",
+        "eyecolor": "Yellow"
+    },
+    {
+        "name":  "Mio Naruse",
+        "anime":  "The Testament of Sister New Devil",
+        "age":  18,
+        "gender":  "Female",
+        "height":  156,
+        "image":  "assets/images/mionaruse.jpg",
+        "haircolor":  "Red",
+        "animegenre":  "Action / Harem / Ecchi / Supernatural",
+        "eyecolor": "Red"
+    },
+    {
+        "name":  "Chisato Hasegawa",
+        "anime":  "The Testament of Sister New Devil",
+        "age":  3000,
+        "gender":  "Female",
+        "height":  168,
+        "image":  "assets/images/chisatohasegawa.png",
+        "haircolor":  "Black",
+        "animegenre":  "Action / Harem / Ecchi / Supernatural",
+        "eyecolor": "Green"
     }
 ];
